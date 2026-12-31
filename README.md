@@ -32,3 +32,4 @@ Open http://localhost:5173/ and log in with the admin credentials you configured
 No live database, frontend build or deployment was verified in the packaging environment; npm registry was unreachable. Install dependencies on your machine with internet access. Do not commit .env or node_modules.
 "# Product_Management" 
 "# Product_Management" 
+"# Product_Management" 
